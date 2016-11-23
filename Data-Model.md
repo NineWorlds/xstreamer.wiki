@@ -36,7 +36,7 @@ Upgrades
 
 Simple example of generating pilot information from a squad:
 
-```html
+```freemarker
 <#list xwsspec.pilots as pilot>
 <div class="squad">
   <b class="pilot">${pilot.name} (${pilot.points})</b><br/>
