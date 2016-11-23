@@ -2,7 +2,7 @@ Here is a rough data model that can be used by the templates for the squads.
 
 The data model is based on the XWSSpec.  This is exposed to freemarker templates as the variable **xwsspec**.  Please see the freemarker [manual](http://freemarker.org/docs/) for more information on using the template language and building templates that can be used with XStreamer.
 
-XWS Root
+# XWS Root
 ```
 xwsspec
   version - String
@@ -13,7 +13,7 @@ xwsspec
   pilots - List<Pilot> - An List of Pilot objects, this makes up the squad.
 ```
 
-Pilots
+##Pilots
 ```
   *hull - Integer - Remaining Hull value for the ship.
   *shields - Integer - Remaining Shields value for the ship
@@ -27,12 +27,12 @@ Pilots
 
 Items marked with an * are additional items unique to XStreamer and not part of the official XWS Spec.
 
-Upgrades
+##Upgrades
 ```
  additionalProperties - Map<String, List<String> - A key value pair of upgrade types and values. 
 ```
 
-## Example
+### Example
 
 Simple example of generating pilot information from a squad:
 
@@ -46,4 +46,30 @@ Simple example of generating pilot information from a squad:
 </div>
 </#list>
 ```
+
+# Ship Data
+
+The ship data is exposed as `allships` variable.  It is a List of **Ship** objects, that contain the actual data for a particular ship.  This contains additional information beyond what is exposed in the XWSSpec.
+
+## Ship
+
+```
+   actions - List<String> - a list of actions supported by the ship.
+   hull - Integer - hull value for the ship
+   shields - Integer - shield value for the ship.
+   agility - Integer - base agility value
+   attack - Integer - base attack value
+   faction - List<String> - a list of factions this ship belongs too.
+   maneuvers - List<List<Integer>> - a matrix of ship maneuvers
+   size - String - whether it is small, large, or huge.
+   xws - the name that xws has this, you can use this to cross reference from the the xwsspec variable.
+   energy - Integer - base energy value.  Only valid for Huge ships.
+   epicpoints - Integer - how many epic points is the ship.
+   maneuversEnergy - List<List<Integer>> - matrix outlining the amount of energy recovered.
+   additionalProperties - Map<String, List<String>> - additional properties not covered above like crew, upgrades, etc.
+```
+
+### Example
+
+To Do!
 
