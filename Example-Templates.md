@@ -2,6 +2,8 @@
 
 This requires XStreamer 0.2.0 or higher.
 
+This template generates a squad file to a simple text file.  This can be imported into OBS Studio and set the text to right align.
+
 ## Example Output
 ```
 (X) Gamma Squadron Pilot #1 - 23
@@ -73,10 +75,10 @@ ${findUpgrade(upgradeType)}
 	</#if>
 	<#if pilot.shields gt 0>
 	   <#lt>${remainingShields(pilot.shields)}<#t>    
-    </#if>
+        </#if>
 	<#if pilot.hull gt 0>
 	   <#lt>${remainingHull(pilot.hull)}
-    </#if>
+        </#if>
     	
 </#list>
 
