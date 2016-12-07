@@ -1,4 +1,4 @@
-# How to Edit Templates on line
+# How to Edit Templates Online
 
 http://freemarker-online.kenshoo.com/
 
