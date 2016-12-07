@@ -47,4 +47,6 @@ xwsspec = {"description":"","faction":"rebel","name":"Close Proximity","pilots":
 
 ```
 
-You can export the data from the xwing-data project as well, and set some example
+## Sample Pilot and Ship Data
+
+TODO
