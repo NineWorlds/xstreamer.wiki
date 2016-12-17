@@ -1,3 +1,29 @@
+# Template Location
+
+Starting with XStreamer v.0.3.0, the templates can now be found in the following directory:
+
+*plugins/us.nineworlds.xstreamer.templates/templates*
+
+The templates directory may have the version number of xstreamer appended to it, so please make sure you are updating the correct one.
+
+## Directory structure
+
+The directory structure has changed starting with v0.3.0.
+
+```
+templates
+   squads
+       html
+       text
+   dice
+       html
+       text
+```
+
+Under the sub-directories *html* and *text* are the corresponding freemarker templates.  HTML templates generate HTML output and can be used with the OBS Browser plugin.   Text templates generate straight text files and can be used with the Text Source plugin.   If you have developed your own templates it is recommended to place them in the appropriate structures.   
+
+If you feel like contributing your templates to the project please consider opening an Issue and attaching them to the the issue.
+
 # How to Edit Templates Online
 
 http://freemarker-online.kenshoo.com/
