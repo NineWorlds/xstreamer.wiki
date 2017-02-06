@@ -24,6 +24,19 @@ Under the sub-directories *html* and *text* are the corresponding freemarker tem
 
 If you feel like contributing your templates to the project please consider opening an Issue and attaching them to the the issue.
 
+## Including and Importing Templates
+
+Templates can [import](http://freemarker.org/docs/ref_directive_import.html) and [include](http://freemarker.org/docs/ref_directive_include.html) other templates.   Including is like a copy and paste operation, and Imports put the code into a namespace that can be referenced.
+
+The correct syntax for the include statement is as follows:
+
+```
+<#include "path/to/file/to/be/included"/>
+```
+
+Note: This is relative to the file that is doing the including.
+
+
 # How to Edit Templates Online
 
 http://freemarker-online.kenshoo.com/
